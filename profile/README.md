@@ -24,9 +24,7 @@ Não precisa ser expert. Só precisa estar disposto a aprender e a ajudar.
 ## Links
 
 - 💬 **Servidor no Fluxer:** https://fluxer.gg/yy6SRDqI
-- 🌐 **Site:** https://srv.attcommunity.xyz
-- 🐙 **GitHub da comunidade:** https://github.attcommunity.xyz/
-- 📦 **Organização no GitHub:** https://github.com/ATT-Community
+- 🌐 **Site:** https://attcommunity.xyz
 - 🔗 **Fluxer (site):** https://fluxer.attcommunity.xyz/
 
 ---
